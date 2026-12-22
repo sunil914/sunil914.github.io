@@ -138,7 +138,7 @@
             <div class="project-top"><span class="project-number">02</span><div class="project-status"><span class="pill complete">Data + SQL + exports complete</span><span class="pill progress">Tableau pending</span></div></div>
             <p class="project-domain">CUSTOMER ANALYTICS</p>
             <h3>Customer Segmentation &amp; Behaviour Analysis</h3>
-            <p>Reproducible SQLite RFM segmentation with a no-write Tableau preflight that enforces five schemas and export grains with rounding-aware product-revenue bounds, independently recomputes every customer’s deterministic R/F/M quintile scores, validates segment rules, and reconciles customer and aggregate totals before export.</p>
+            <p>Reproducible SQLite RFM segmentation with a no-write Tableau preflight that enforces five schemas, export grains, rounding-aware bounds and deterministic R/F/M scores, plus four regression tests protecting the rebuilt source, required views, KPI totals and export-column order.</p>
             <div class="metric-row"><span><strong>£8.91M</strong> Revenue</span><span><strong>4,338</strong> Customers</span><span><strong>661</strong> At risk</span></div>
             <ul class="tags"><li>Python</li><li>SQL</li><li>RFM</li><li>Customer strategy</li></ul>
             <div class="card-links">
@@ -146,6 +146,7 @@
               <a href="https://github.com/sunil914/customer-segmentation-and-behaviour_analysis/blob/main/README.md#reproduce-the-prepared-data" target="_blank" rel="noreferrer">Reproduction guide ↗</a>
               <a href="https://github.com/sunil914/customer-segmentation-and-behaviour_analysis/blob/main/scripts/prepare_data.py" target="_blank" rel="noreferrer">Data preparation ↗</a>
               <a href="https://github.com/sunil914/customer-segmentation-and-behaviour_analysis/blob/main/scripts/export_tableau_data.py" target="_blank" rel="noreferrer">Rounding-aware RFM export + preflight ↗</a>
+              <a href="https://github.com/sunil914/customer-segmentation-and-behaviour_analysis/blob/main/tests/test_export_tableau_data.py" target="_blank" rel="noreferrer">Exporter regression tests ↗</a>
               <a href="https://github.com/sunil914/customer-segmentation-and-behaviour_analysis/blob/main/tableau/TABLEAU_BUILD_GUIDE.md" target="_blank" rel="noreferrer">Tableau build guide ↗</a>
               <a href="https://github.com/sunil914/customer-segmentation-and-behaviour_analysis/blob/main/tableau/VALIDATION_CHECKLIST.md" target="_blank" rel="noreferrer">Validation checklist ↗</a>
             </div>
